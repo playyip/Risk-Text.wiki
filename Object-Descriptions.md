@@ -2,7 +2,7 @@ It's useful for write out the game objects in a verbose format to make it easier
 
 e.g.
 
-Countries have territories
+Continents have territories
 
 Countries have names
 
