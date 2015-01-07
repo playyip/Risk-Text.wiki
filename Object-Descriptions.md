@@ -10,15 +10,18 @@ Territories have names
 
 Territories can belong to zero or 1 players
 
-Players have an army
+A Player has an army
 
 An Army has a number of troops
 
+A player can attack territories adjacent to a territory they occupy
+ 
 A die has 6 sides, numbered 1 to 6
 
 The attaking player throws 3 dice
 
 The defending player throws 2 dice
+
 
 
 etc. etc..
