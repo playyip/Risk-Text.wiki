@@ -1,1 +1,16 @@
-Welcome to the Risk-Text wiki!
+It's useful for write out the game objects in a verbose format to make it easier to work out the class structure
+
+e.g.
+
+Countries have territories
+Countries have names
+Territories have names
+Territories can belong to zero or 1 players
+Players have an army
+An Army has a number of troops
+A die has 6 sides, numbered 1 to 6
+The attaking player throws 3 dice
+The defending player throws 2 dice
+
+etc. etc..
+
