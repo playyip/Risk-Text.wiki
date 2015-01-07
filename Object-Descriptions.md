@@ -14,7 +14,7 @@ A Player has an army
 
 An Army has a number of troops
 
-A player can attack territories adjacent to a territory they occupy
+A Player can attack territories adjacent to a territory they occupy
  
 A die has 6 sides, numbered 1 to 6
 
