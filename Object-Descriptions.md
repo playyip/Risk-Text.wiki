@@ -4,7 +4,9 @@ e.g.
 
 Continents have territories
 
-Countries have names
+Continents have names
+
+Continents have values
 
 Territories have names
 
