@@ -14,6 +14,10 @@ Territories can belong to zero or 1 players
 
 A Player has an army
 
+A Payer can attack
+
+A Player can defend
+
 An Army has a number of troops
 
 A Player can attack territories adjacent to a territory they occupy
